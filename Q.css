@@ -1,0 +1,925 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+   width: 100%;
+   height: 4000px;
+   
+    font-family: 'Arial', sans-serif;
+}
+
+/* شريط علوي */
+.q1 {
+   
+    background-color: rgba(158, 169, 32, 0.7);
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+        margin-left: 0;
+position: fixed;
+z-index: 77;
+}
+
+/* أيقونة الهوم */
+.w3 {
+    height: 40px;
+    width: auto;
+    margin-left: 70px;
+}
+
+/* أيقونة البحث */
+.w8 {
+    background-image: url("search.png");
+    background-repeat: no-repeat;
+    background-size: 20PX ;
+    height: 30px;
+    width: 300px;
+   background-position: left;
+   border-radius: 25px;
+   background-position-x: 34px;
+   margin-left: 40px;
+}
+
+/* روابط القائمة */
+.links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin-left: 400px;
+}
+
+.links li {
+    display: inline-block;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* سكشن الخلفية */
+.e1 {
+    margin-left: 0px;
+    width: 100%;
+    height: 100vh;
+    background-image: url("beautinow-niche-perfume-0sHorINihAI-unsplash (1).jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.home-overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0 , 0.7);
+}
+
+.home-content {
+    width: 60%;
+    max-width: 700px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+.home-title {
+    font-size: 47px;
+   
+    
+    text-transform: uppercase;
+}
+
+.home-p {
+    letter-spacing: 1.5px;
+    margin: 15px 0;
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+.home-btn {
+    width: 140px;
+    padding: 12px 0;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    text-transform: capitalize;
+    margin: 10px 5px;
+}
+
+.home-btn2 {
+    background-color: blue;
+    color: #fff;
+}
+
+.home-btn:hover {
+    opacity: 0.7;
+}
+
+/* سكشن الخدمات */
+.adf {
+    width: 100%;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.wq21 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.ty {
+    height: 2px;
+    background-color: black;
+    width: 20%;
+    margin: 0 auto 40px auto;
+}
+
+.ert {
+    width: 300px;
+    height: 220px;
+    border: 2px solid #cde918;
+    display: inline-block;
+    vertical-align: top;
+    margin: 20px;
+    padding: 20px;
+    box-sizing: border-box;
+   
+}
+
+.ert img {
+    display: block;
+    margin: 0 auto 10px auto; 
+    
+}
+
+.ert h2 {
+    margin: 10px 0;
+    
+}
+
+.ert p {
+    margin: 10px 0;
+    font-size: 14px;
+    color: #333;
+    opacity: 0.5;
+    
+}
+
+.ert a {
+    display: inline-block;
+    margin-top: 10px;
+    color: blue;
+    text-decoration: none;
+    font-weight: bold;
+    
+}
+.ert{
+     
+    position: relative;
+}
+
+.ert a:hover {
+    text-decoration: underline;
+}
+ .ert:hover{
+transition:4s;
+
+
+
+}
+ .ert:after{
+        position: absolute;
+        content: "";
+        
+        width: 0;
+        height: 0;
+        top: 0;
+        left: 0;
+        
+
+        background-color: rgb(219, 153, 46);
+        opacity: 0;
+        z-index: -1;
+    }
+    .ert:hover::after{
+        width: 298px;
+        height: 220px;
+        opacity: 0.8;
+        transition: 0.5s;
+        border-radius: 10px;
+    }
+    .ert:hover p{
+        color: black;
+    }
+    .ert:hover h2{
+        color: #ecf802;
+    }
+
+.ytu h1{
+    text-align: center;
+    font-size: 55px;
+}
+
+.ytu{
+margin-left: 00px;
+    width: 100%;
+height: 100vh;
+    background-color: rgba(236, 255, 26, 0.4)
+
+
+    
+}
+
+.weq2{
+margin-left:auto;
+margin-right: auto;
+width: 153px;
+height: 05px;
+background-color: yellow;
+
+}
+
+
+.ytu { text-align: center; padding: 32px 20px 80px; margin: 0 0px;  }
+.ytu h1 { font-size: 60px; font-weight: 700; }
+.yy {max-width: 960px; margin: 26px auto 0; display: grid; grid-template-columns: repeat(3,300px);gap: 30px; }
+
+.img, .img2 { width: 300px; height: 200px; position: relative; border-radius: 6px; overflow: hidden; cursor: pointer; }
+.img img, .img2 img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
+.img:hover img, .img2:hover img { transform: scale(1.1); }
+
+.img .overlay, .img2 .overlay {
+  position: absolute; inset: 0;
+  background: rgba(0,124,204,0.65);
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  color: #fff; opacity: 0; transition: opacity 0.4s ease;
+  text-align: center; padding: 10px;
+}
+.img:hover .overlay, .img2:hover .overlay { opacity: 1; }
+
+.overlay h3 { margin-bottom: 8px; font-size: 20px; }
+.overlay p { margin-bottom: 10px; font-size: 14px; }
+.overlay a img { width: 28px; margin: 0 5px; transition: transform 0.3s; }
+.overlay a img:hover { transform: scale(1.2); }
+
+.offer h2{
+text-align: center;
+margin-top: 85px;
+font-size: 50;
+
+}
+
+.t6{width: 153px;
+height: 05px;
+background-color: rgb(243, 243, 19);
+margin-left: 670;
+
+
+}
+
+.o{
+    width: 80%;
+    margin: auto;
+}
+.ds{
+    text-align: center;
+    padding-top: 85px;
+    font-size: 40px;
+    text-transform: capitalize;
+    }
+    .fp{
+        width: 90px;
+       border: 2px solid rgb(108, 108, 214);
+        margin: auto;
+        margin-top: 10px; 
+    } 
+    .offeritem{
+        width: 300px;
+        height: 200px;
+        border: 1px solid rgb(108, 108, 214);
+        padding: 25px 15px 30px 50px;
+        border-radius: 10px;
+    }
+    .e{
+        overflow: auto;  
+    }
+    .offerdiv{
+        float: left;
+        width: 30%;
+        margin: 2%  0%;
+        position: relative;
+    }
+    .item2{
+        margin: 2% 5%;
+    }
+     
+    p {
+        color: rgb(170, 165, 165);
+        padding-top: 7px;
+    }
+    .aaaaa{
+         position: absolute;
+        left: 10px ;
+        top: 20px;
+        font-size: 20px;
+        color: rgb(99, 99, 216);
+    } 
+    .offeritem:after{
+        position: absolute;
+        content: "";
+        width: 0;
+        height: 0;
+        top: 0;
+        left: 0;
+        background-color: rgb(226, 238, 167);
+        opacity: 0;
+        z-index: -1;
+    }
+    .offeritem:hover::after{
+        width: 300px;
+        height: 200px;
+        opacity: 0.8;
+        transition: 0.5s;
+        border-radius: 10px;
+    }
+    .offeritem:hover p{
+        color: black;
+    }
+    .offeritem:hover h2{
+        color: #ecf802;
+    }
+    .offeritem:hover  .aaaaa{
+        color: black;}
+
+        
+        
+.kd{
+
+margin: 30 20;
+    float: right;
+}
+
+.kd  .eur{margin-top: 900px;
+
+}
+.why-us {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  padding: 80px 100px;
+}
+
+.why-text {
+  flex: 1;
+}
+
+.why-text h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #222;
+}
+
+.why-text p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 15px;
+  color: #444;
+}
+
+.why-text img {
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+.why-img {
+  flex: 1;
+  text-align: center;
+}
+
+.why-img img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+
+.df{
+width: 80;
+height: 4;
+    background-color: #cde918;
+    margin-bottom: 20;
+}
+   
+
+.active{
+
+text-align: center;
+margin-top: 15px;
+width: 100%;
+
+}
+.d{
+height: 15px;
+width: 15px;
+margin: 0 5px;
+background-color: #bbb;
+border-radius: 50%;
+display: inline-block;
+transition: background-color 0.3s ease;
+
+}
+.da{
+
+height: 15px;
+width: 15px;
+margin: 0 5px;
+background-color: #daf50b;
+border-radius: 50%;
+display: inline-block;
+
+}
+.d:hover{
+
+background-color: #daf50b;
+
+}
+.riqoe{ 
+  position: relative;
+  height: 290px;
+  width: 1200;
+ 
+  background: url(trung-do-bao-Y9SA59I-fYw-unsplash\ \(1\).jpg)  ;
+   background-attachment: fixed;
+  background-size: cover;
+ 
+  position: relative;
+      z-index: 1;
+      flex: 1;
+}
+.riqoe::after{
+
+content: "";
+position: absolute;
+background-color: rgba(0, 0, 0, 0.6);
+
+
+}
+.stats {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      text-align: center;
+      background: url("background.jpg") no-repeat center center;
+      background-size: cover;
+      position: relative;
+      padding: 80px 20px;
+      color: #fff;
+    }
+    .stats::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.6);
+    }
+    .stat {
+      position: relative;
+      z-index: 1;
+      flex: 1;
+    }
+    .stat i {
+      font-size: 40px;
+      margin-bottom: 10px;
+      color: #1e90ff;
+    }
+    .stat h3 {
+      font-size: 30px;
+      margin: 10px 0;
+    }
+    .stat p {
+      font-size: 16px;
+      opacity: 0.9;
+    }
+    .pricing {
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .pricing .title {
+      font-size: 32px;
+      margin-bottom: 40px;
+      text-transform: capitalize;
+    }
+    .pricing-container {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+    .pricing-card {
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 30px 20px;
+      width: 280px;
+      transition: 0.3s;
+      background: #fff;
+     position: relative;
+    }
+    .pricing-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+    .pricing-card h3 {
+      margin-bottom: 15px;
+      font-size: 15px;
+    }
+    .price {
+      font-size: 60px;
+      font-weight: bold;
+      margin: 15px 0;
+    }
+    .price span {
+      font-size: 14px;
+      color: #777;
+    }
+    .pricing-card ul {
+      list-style: none;
+      padding: 0;
+      margin: 20px 0;
+    }
+    .pricing-card ul li {
+      margin: 8px 0;
+      color: #555;
+    }
+    .pricing-card button {
+      padding: 10px 20px;
+      border: 1px solid #333;
+      border-radius: 20px;
+      background: none;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .pricing-card button:hover {
+      background: #333;
+      color: #fff;
+    }
+    .pricing-card :hover:after{
+ 
+
+        opacity: 0.8;
+       
+       background-color: #daf50b;
+
+
+        
+    }
+    .pricing-card:hover{
+
+        background-color: rgba(226, 238, 167,0.7);
+   
+
+
+
+    }
+    .pricing-card:hover h3{
+
+      color: #daf50b;
+      
+    }
+
+.trwqgd {
+  height: 400px;
+  width: 100%;
+  background-image: url("laura-chouette-EdoliBYYpfE-unsplash.jpg");
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+
+}
+.trwqgd::after{
+  content: "";
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+position: absolute;
+background-color: rgba(0, 0, 0 , 0.7);
+z-index: 0;
+}
+
+.team-member::after{
+
+
+
+ content: "";
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+position: absolute;
+z-index: 5;
+
+
+}
+.team-member {
+  position: relative;
+  z-index: 1;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  width: 220px;
+  color: #fff;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.team-member:hover {
+  transform: translateY(-10px);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.team-member h3 {
+  margin: 10px 0 5px;
+  font-size: 18px;
+}
+
+.team-member .role {
+  color: #ffd700;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.team-member p {
+  font-size: 20px;
+  opacity:2;
+  color: #ffe600;
+}
+
+.imge4, .imge12 {
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+  margin: 0 auto 10px;
+  background-position: center;
+  background-size: cover;
+}
+
+.imge4 {
+  background-image: url("uifaces-popular-avatar.jpg");
+}
+
+.imge12 {
+  background-image: url("uifaces-popular-avatar (1).jpg");
+}
+:root {
+  --accent: #c69f73;
+  --text: #fff;
+}
+
+
+}
+
+.team-section {
+  padding:60px 20px;
+  max-width:1200px;
+  margin:auto;
+  text-align:center;
+}
+
+.team-section h2 {
+  font-size:32px;
+  margin-bottom:10px;
+  text-align: center;
+}
+
+.team-section p {
+  color:#ccc;
+  margin-bottom:40px;
+}
+
+.team-grid {
+  display:grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.team-card {
+  position:relative;
+  overflow:hidden;
+  border-radius:12px;
+  cursor:pointer;
+}
+
+.team-card img {
+  width:100%;
+  display:block;
+  border-radius:12px;
+  transition: transform .5s ease;
+}
+
+.team-card .overlay {
+  position:absolute;
+  top:0; left:0;
+  width:100%; height:100%;
+  background:rgba(0,0,0,0.6);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  opacity:0;
+  transform: translateY(100%);
+  transition: all .5s ease;
+  color:var(--text);
+}
+
+.team-card:hover img {
+  transform:scale(1.1);
+}
+
+.team-card:hover .overlay {
+  opacity:1;
+  transform: translateY(0);
+}
+
+.overlay .name {
+  font-size:18px;
+  font-weight:700;
+  margin-bottom:5px;
+}
+
+.overlay .role {
+  font-size:14px;
+  color:#ddd;
+  margin-bottom:15px;
+}
+
+.overlay .social {
+  display:flex;
+  gap:12px;
+}
+
+.overlay .social a {
+  width:40px; height:40px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:rgba(255,255,255,0.2);
+  color:var(--text);
+  transition:all .3s ease;
+}
+
+.overlay .social a:hover {
+  background:var(--accent);
+  color:#111;
+}
+
+  .recent-news-section {
+    padding: 60px 20px;
+    background: #ffffff;
+    color: #e51313;
+  }
+  .recent-news-section .container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .recent-news-section h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+  }
+  .news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+  }
+  .news-card {
+    background: #1a1f29;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform .3s ease, box-shadow .3s ease;
+  }
+  .news-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.5);
+  }
+  .news-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+  .news-info {
+    display: flex;
+    gap: 10px;
+    font-size: 13px;
+    color: #aaa;
+    margin: 12px 16px 0 16px;
+  }
+  .news-title {
+    font-size: 20px;
+    margin: 10px 16px 0 16px;
+    color: #fff;
+  }
+  .news-desc {
+    font-size: 14px;
+    color: #ccc;
+    margin: 8px 16px;
+    flex-grow: 1;
+  }
+  .read-more {
+    display: inline-block;
+    margin: 0 16px 16px 16px;
+    padding: 8px 16px;
+    background: #c69f73;
+    color: #111;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: background .3s ease;
+  }
+  .read-more:hover {
+    background: #ae8c5f;
+  }
+ .contact-section {
+    padding: 60px 20px;
+    background: #0f1720;
+    color: #f5f5f5;
+  }
+  .contact-section .container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .contact-section h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 90px;
+  }
+  .contact-section .subtitle {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #ccc;
+  }
+  .contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(320px,1fr));
+    gap: 30px;
+  }
+  .contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  .contact-form input,
+  .contact-form textarea {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #1a1f29;
+    color: #fff;
+    font-size: 15px;
+  }
+  .contact-form input:focus,
+  .contact-form textarea:focus {
+    outline: 2px solid #c69f73;
+  }
+  .contact-form button {
+    padding: 12px;
+    background: #c69f73;
+    border: none;
+    border-radius: 8px;
+    color: #111;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background .3s ease;
+  }
+  .contact-form button:hover {
+    background: #ae8c5f;
+  }
+  .contact-info h3 {
+    margin-bottom: 15px;
+    font-size: 20px;
+    
+  }
+  .contact-info p {
+    margin-bottom: 10px;
+    color: #ddd;
+  } 
